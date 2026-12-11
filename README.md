@@ -37,3 +37,4 @@ Known issue: gpui text doesn't paint on my machine, so the app has no on-screen 
 
 - Syntax highlighting uses syntect's bundled grammars (no TypeScript or TOML yet).
 - Bundled font: [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), SIL OFL 1.1.
+- Licensed under MIT (see `LICENSE`).

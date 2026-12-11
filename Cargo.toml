@@ -2,6 +2,7 @@
 name = "bracket"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Pretty screenshots of code: Dracula, a macOS window, an ASCII gradient backdrop."
 
 [lib]
